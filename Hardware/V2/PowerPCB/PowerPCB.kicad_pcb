@@ -3746,7 +3746,7 @@
 		(descr "Capacitor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf, https://docs.google.com/spreadsheets/d/1BsfQQcO9C6DZCsRaXUlFlo91Tg2WpOkGARC1WS5S8t0/edit?usp=sharing), generated with kicad-footprint-generator")
 		(tags "capacitor handsolder")
 		(property "Reference" "C5"
-			(at 0 -1.68 90)
+			(at 3.123 0.2734 90)
 			(layer "F.SilkS")
 			(uuid "98344a2c-f9f6-4848-b66b-82a353bb4b25")
 			(effects
@@ -3757,7 +3757,7 @@
 			)
 		)
 		(property "Value" "100n"
-			(at 0 1.68 90)
+			(at 3.748 -1.0266 90)
 			(layer "F.Fab")
 			(uuid "55a1b961-542d-439a-b9d0-60ca40057935")
 			(effects
@@ -3946,7 +3946,7 @@
 		(descr "Thermally-enhanced 5x6mm 6-pin package, https://www.st.com/resource/en/datasheet/stl40dn3llh5.pdf")
 		(tags "PowerFLAT5x6")
 		(property "Reference" "Q3"
-			(at 5.707 -2.4076 270)
+			(at 4.4322 -0.9668 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "8252a774-88eb-4de7-94e7-a534888894db")
@@ -3958,7 +3958,7 @@
 			)
 		)
 		(property "Value" "STL15N65M5"
-			(at 4.2338 -2.4584 270)
+			(at -4.3428 0.1582 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "ba3f32b1-3fe2-461e-b991-552ff9e5aabe")
@@ -4261,7 +4261,7 @@
 		(descr "SMD capacitor, aluminum electrolytic, United Chemi-Con, 4.0x5.7mm")
 		(tags "capacitor electrolytic")
 		(property "Reference" "C6"
-			(at 0 -3.2 0)
+			(at 1.4602 -3.044 0)
 			(layer "F.SilkS")
 			(uuid "a8b3371d-e0cb-4f73-b419-301dbcbb6d8c")
 			(effects
@@ -4272,7 +4272,7 @@
 			)
 		)
 		(property "Value" "4u7/25V"
-			(at 0 3.2 0)
+			(at 6.8602 -0.269 0)
 			(layer "F.Fab")
 			(uuid "3c80573b-0077-446a-a801-5d903aa946a0")
 			(effects
@@ -4980,7 +4980,7 @@
 		(descr "SOT, 3 Pin (JEDEC TO-236 Var AB https://www.jedec.org/document_search?search_api_views_fulltext=TO-236), generated with kicad-footprint-generator ipc_gullwing_generator.py")
 		(tags "SOT TO_SOT_SMD")
 		(property "Reference" "Q2"
-			(at 0 -2.4 0)
+			(at -3.1258 0.7197 0)
 			(layer "F.SilkS")
 			(uuid "c9254fa3-8f95-4c15-84a4-daa4fe1b9957")
 			(effects
@@ -4991,7 +4991,7 @@
 			)
 		)
 		(property "Value" "MMBTA42"
-			(at 0 2.4 0)
+			(at -5.5258 -0.6553 0)
 			(layer "F.Fab")
 			(uuid "580eca8f-4f5e-4c23-937c-54aaefbf6a54")
 			(effects
@@ -6139,7 +6139,7 @@
 		(descr "Wuerth, WS-SLTV, 450301014042, https://www.we-online.com/components/products/datasheet/450301014042.pdf")
 		(tags "switch single-pole opposite-side-connection double-throw SPDT würth wurth")
 		(property "Reference" "SW1"
-			(at -7.366 0.0508 90)
+			(at -0.0508 2.5282 0)
 			(layer "B.SilkS")
 			(uuid "131044b4-2770-4dc6-a1bc-517ba0a23324")
 			(effects
@@ -6151,7 +6151,7 @@
 			)
 		)
 		(property "Value" "LE/TE"
-			(at -6.096 0.7112 90)
+			(at -0.0508 3.7282 0)
 			(layer "B.Fab")
 			(uuid "e90afd63-19a3-4597-a910-526a95aaa673")
 			(effects
@@ -6230,7 +6230,7 @@
 			(uuid "34d86aa2-90f0-4c88-acbf-19635f2268cc")
 		)
 		(fp_text user "${REFERENCE}"
-			(at -7.366 0.0508 90)
+			(at -0.0508 2.5032 0)
 			(layer "B.Fab")
 			(uuid "2b9b449f-7ee7-4a8a-94c5-f5734093021d")
 			(effects
@@ -6294,7 +6294,7 @@
 		(descr "Diode, MELF,,")
 		(tags "Diode MELF ")
 		(property "Reference" "D2"
-			(at 0 2.5 90)
+			(at -0.0058 4.5044 90)
 			(layer "B.SilkS")
 			(uuid "1c3ae60e-357a-4b6a-a3ca-3c5a52a80dfb")
 			(effects
@@ -6306,7 +6306,7 @@
 			)
 		)
 		(property "Value" "SM4007"
-			(at -0.25 -2.5 90)
+			(at -0.1808 2.4294 90)
 			(layer "B.Fab")
 			(uuid "f0fcac93-a9f6-4513-a65b-9d9200a8ce96")
 			(effects
@@ -6550,7 +6550,7 @@
 			(uuid "5e519cd5-be74-4b27-abad-4282cb3ef3af")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 2.5 90)
+			(at -0.0058 4.5044 90)
 			(layer "B.Fab")
 			(uuid "e275a2c8-137e-4330-88a5-012902e92be8")
 			(effects
@@ -6601,7 +6601,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R1"
-			(at 0 1.65 90)
+			(at -2.8158 -0.371 90)
 			(layer "B.SilkS")
 			(uuid "a47dec6d-9e1b-4d8f-b07d-04518e594b4b")
 			(effects
@@ -6613,7 +6613,7 @@
 			)
 		)
 		(property "Value" "2M2"
-			(at -0.1524 -1.6256 90)
+			(at -3.4408 0.854 90)
 			(layer "B.Fab")
 			(uuid "0884958d-c2e9-4e86-85f0-30e99f48cc4c")
 			(effects
@@ -6987,7 +6987,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R4"
-			(at 0 1.65 90)
+			(at 2.4658 3.2244 90)
 			(layer "B.SilkS")
 			(uuid "a3c0a752-72e5-4b5e-9777-cafc74e73629")
 			(effects
@@ -6999,7 +6999,7 @@
 			)
 		)
 		(property "Value" "2M2"
-			(at 0 -1.65 90)
+			(at 2.5908 1.8744 90)
 			(layer "B.Fab")
 			(uuid "7f2ac34b-3087-4a54-827b-d6d33d2fc6ae")
 			(effects
@@ -7180,7 +7180,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R5"
-			(at 0 1.65 0)
+			(at 4.1746 -1.6628 0)
 			(layer "B.SilkS")
 			(uuid "f962d818-02ac-4453-a606-dc28af63d403")
 			(effects
@@ -7192,7 +7192,7 @@
 			)
 		)
 		(property "Value" "330k"
-			(at 0 -1.65 0)
+			(at 4.1496 -0.2378 0)
 			(layer "B.Fab")
 			(uuid "5ad20300-d1a3-458f-a721-fb5a7b05a27f")
 			(effects
@@ -7373,7 +7373,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R2"
-			(at 0 1.65 90)
+			(at 2.9158 -0.9236 90)
 			(layer "B.SilkS")
 			(uuid "7646e7ae-1e0c-4e6c-9d67-28d94c49b4ad")
 			(effects
@@ -7385,7 +7385,7 @@
 			)
 		)
 		(property "Value" "2M2"
-			(at 0 -1.65 90)
+			(at 2.8158 -2.2736 90)
 			(layer "B.Fab")
 			(uuid "c985ad10-8cc2-4dfd-9ad1-546ec18ed6ab")
 			(effects
@@ -7566,7 +7566,7 @@
 		(descr "Resistor SMD 0805 (2012 Metric), square (rectangular) end terminal, IPC-7351 nominal with elongated pad for handsoldering. (Body size source: IPC-SM-782 page 72, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
 		(tags "resistor handsolder")
 		(property "Reference" "R3"
-			(at 0 1.65 90)
+			(at 2.9158 1.2306 90)
 			(layer "B.SilkS")
 			(uuid "95bedab6-f703-44db-aeda-9cb6f29b3abd")
 			(effects
@@ -7578,7 +7578,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 0 -1.65 90)
+			(at 2.7658 -0.1944 90)
 			(layer "B.Fab")
 			(uuid "68e864c5-3657-4eae-bba1-c48736d446c5")
 			(effects
@@ -7759,7 +7759,7 @@
 		(descr "Diode, MELF,,")
 		(tags "Diode MELF ")
 		(property "Reference" "D3"
-			(at 0 2.5 90)
+			(at -0.3074 -2.5246 90)
 			(layer "B.SilkS")
 			(uuid "66f34f85-395b-4d0f-889e-598866e129f7")
 			(effects
@@ -7771,7 +7771,7 @@
 			)
 		)
 		(property "Value" "SM4007"
-			(at -0.25 -2.5 90)
+			(at -0.4074 -3.8496 90)
 			(layer "B.Fab")
 			(uuid "e6f1eb82-e6c0-470a-9ea2-4597f520f0be")
 			(effects
@@ -8015,7 +8015,7 @@
 			(uuid "29144012-62a3-4c07-be37-93cd2edd322e")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 2.5 90)
+			(at -0.3074 -2.5246 90)
 			(layer "B.Fab")
 			(uuid "1e69a5f5-ff63-4cc4-947a-8b2b676a9bda")
 			(effects

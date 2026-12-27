@@ -20487,22 +20487,6 @@
 		(uuid "ed536026-5727-4f50-ad2f-06d68d7f4669")
 	)
 	(segment
-		(start 288.8 192.15)
-		(end 288.65 192)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "")
-		(uuid "6f239e36-5082-49f2-9a09-8be0b505517b")
-	)
-	(segment
-		(start 290.2 192.15)
-		(end 288.8 192.15)
-		(width 0.2)
-		(layer "B.Cu")
-		(net "")
-		(uuid "a1d05dfa-ed26-424c-a15d-fe81fd4dd9d8")
-	)
-	(segment
 		(start 147.32 198.755)
 		(end 146.685 199.39)
 		(width 0.2)
