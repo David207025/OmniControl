@@ -19,7 +19,7 @@
     "version": "2.0"
   },
   "pages": [
-    {
+        {
       "content": "md",
       "layout": {
         "orientation": false,
@@ -28,160 +28,6 @@
       
       "local_fields": {
         "document_title": "Page 1",
-        "document_type": "Overview",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./overview.md",
-      "schema": "default"
-    },
-    {
-      "content": "md",
-      "layout": {
-        "orientation": false,
-        "size": "a4"
-      },
-      
-      "local_fields": {
-        "document_title": "Page 2",
-        "document_type": "Details - V1",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./v1.md",
-      "schema": "default"
-    },
-    {
-      "content": "sch",
-      "layout": {
-        "orientation": true,
-        "size": "a3"
-      },
-      
-      "local_fields": {
-        "document_title": "Page 3",
-        "document_type": "Schematic AC",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./Hardware/V1/OmniControl.kicad_sch",
-      "schema": "default"
-    },
-    {
-      "content": "sch",
-      "layout": {
-        "orientation": true,
-        "size": "a3"
-      },
-      "local_fields": {
-        "document_title": "Page 4",
-        "document_type": "Schematic DC",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./Hardware/V1/Logic_PCB.kicad_sch",
-      "schema": "default"
-    },
-    {
-      "content": "pcb",
-      "layout": {
-        "orientation": false,
-        "size": "a4"
-      },
-      "extra_args": [
-        "--black-and-white"
-      ],
-      "local_fields": {
-        "document_title": "Page 5",
-        "document_type": "PCB Outline",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts",
-      "schema": "default"
-    },
-    {
-      "content": "pcb",
-      "layout": {
-        "orientation": false,
-        "size": "a4"
-      },
-      "extra_args": [
-        "--black-and-white"
-      ],
-      "local_fields": {
-        "document_title": "Page 6",
-        "document_type": "Layout Top",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, F.Cu",
-      "schema": "default"
-    },
-    {
-      "content": "pcb",
-      "layout": {
-        "orientation": false,
-        "size": "a4"
-      },
-      "extra_args": [
-        "--black-and-white",
-        "--mirror"
-      ],
-      "local_fields": {
-        "document_title": "Page 7",
-        "document_type": "Layout Bot",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, B.Cu",
-      "schema": "default"
-    },
-    {
-      "content": "pcb",
-      "layout": {
-        "orientation": false,
-        "size": "a4"
-      },
-      "extra_args": [
-        "--black-and-white"
-      ],
-      "local_fields": {
-        "document_title": "Page 8",
-        "document_type": "Placement Top",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, F.Silkscreen, F.Fab",
-      "schema": "default"
-    },
-    {
-      "content": "pcb",
-      "layout": {
-        "orientation": false,
-        "size": "a4"
-      },
-      "extra_args": [
-        "--black-and-white"
-      ],
-      "local_fields": {
-        "document_title": "Page 9",
-        "document_type": "Placement Bot",
-        "page": "1",
-        "pages": "1"
-      },
-      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, B.Silkscreen, B.Fab",
-      "schema": "default"
-    },
-    {
-      "content": "md",
-      "layout": {
-        "orientation": false,
-        "size": "a4"
-      },
-      
-      "local_fields": {
-        "document_title": "Page 10",
         "document_type": "Details - V2",
         "page": "1",
         "pages": "1"
@@ -197,7 +43,7 @@
       },
       
       "local_fields": {
-        "document_title": "Page 11",
+        "document_title": "Page 2",
         "document_type": "Schematic Power PCB",
         "page": "1",
         "pages": "1"
@@ -215,7 +61,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 12",
+        "document_title": "Page 3",
         "document_type": "Power PCB Outline",
         "page": "1",
         "pages": "1"
@@ -233,7 +79,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 13",
+        "document_title": "Page 4",
         "document_type": "Power PCB Layout Top",
         "page": "1",
         "pages": "1"
@@ -252,7 +98,7 @@
         "--mirror"
       ],
       "local_fields": {
-        "document_title": "Page 14",
+        "document_title": "Page 5",
         "document_type": "Power PCB Layout Bot",
         "page": "1",
         "pages": "1"
@@ -270,7 +116,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 15",
+        "document_title": "Page 6",
         "document_type": "Power PCB Placement Top",
         "page": "1",
         "pages": "1"
@@ -288,7 +134,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 16",
+        "document_title": "Page 7",
         "document_type": "Power PCB Placement Bot",
         "page": "1",
         "pages": "1"
@@ -307,7 +153,7 @@
       },
       
       "local_fields": {
-        "document_title": "Page 17",
+        "document_title": "Page 8",
         "document_type": "Schematic Logic PCB",
         "page": "1",
         "pages": "1"
@@ -325,7 +171,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 18",
+        "document_title": "Page 9",
         "document_type": "Logic PCB Outline",
         "page": "1",
         "pages": "1"
@@ -343,7 +189,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 19",
+        "document_title": "Page 10",
         "document_type": "Logic PCB Layout Top",
         "page": "1",
         "pages": "1"
@@ -362,7 +208,7 @@
         "--mirror"
       ],
       "local_fields": {
-        "document_title": "Page 20",
+        "document_title": "Page 11",
         "document_type": "Logic PCB Layout Bot",
         "page": "1",
         "pages": "1"
@@ -380,7 +226,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 21",
+        "document_title": "Page 12",
         "document_type": "Logic PCB Placement Top",
         "page": "1",
         "pages": "1"
@@ -398,7 +244,7 @@
         "--black-and-white"
       ],
       "local_fields": {
-        "document_title": "Page 22",
+        "document_title": "Page 13",
         "document_type": "Logic PCB Placement Bot",
         "page": "1",
         "pages": "1"

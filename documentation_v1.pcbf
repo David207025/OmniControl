@@ -1,0 +1,162 @@
+{
+  "$schema": "file:///Users/davidvacaroiu/.pcb-forge/templates/generated/htl.schema.json",
+  "global_fields": {
+    "betreuer": "SreS",
+    "date": "09.09.2026",
+    "document_status": "Prototype",
+    "gepr": "VacD",
+    "gez": "VacD",
+    "id_nr": "4AHEL",
+    "lang": "DE",
+    "material": "",
+    "name": "David Vacaroiu, Valerie Niederreiter",
+    "revision": "1",
+    "scale": "1:1",
+    "share": "SreS",
+    "subtitle": "",
+    "title": "OmniControl",
+    "tolerance": "",
+    "version": "1.0"
+  },
+  "pages": [
+    {
+      "content": "md",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      
+      "local_fields": {
+        "document_title": "Page 1",
+        "document_type": "Details - V1",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./v1.md",
+      "schema": "default"
+    },
+    {
+      "content": "sch",
+      "layout": {
+        "orientation": true,
+        "size": "a3"
+      },
+      
+      "local_fields": {
+        "document_title": "Page 2",
+        "document_type": "Schematic AC",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/V1/OmniControl.kicad_sch",
+      "schema": "default"
+    },
+    {
+      "content": "sch",
+      "layout": {
+        "orientation": true,
+        "size": "a3"
+      },
+      "local_fields": {
+        "document_title": "Page 3",
+        "document_type": "Schematic DC",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/V1/Logic_PCB.kicad_sch",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 4",
+        "document_type": "PCB Outline",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 5",
+        "document_type": "Layout Top",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, F.Cu",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white",
+        "--mirror"
+      ],
+      "local_fields": {
+        "document_title": "Page 6",
+        "document_type": "Layout Bot",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, B.Cu",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 7",
+        "document_type": "Placement Top",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, F.Silkscreen, F.Fab",
+      "schema": "default"
+    },
+    {
+      "content": "pcb",
+      "layout": {
+        "orientation": false,
+        "size": "a4"
+      },
+      "extra_args": [
+        "--black-and-white"
+      ],
+      "local_fields": {
+        "document_title": "Page 8",
+        "document_type": "Placement Bot",
+        "page": "1",
+        "pages": "1"
+      },
+      "path": "./Hardware/V1/OmniControl.kicad_pcb;Edge.Cuts, B.Silkscreen, B.Fab",
+      "schema": "default"
+    }
+
+  ]
+}
