@@ -1,7 +1,7 @@
 # OmniControl
 ## Overview
 
-OmniControl is a smart home automation system based on wireless communication, removing the need for new wiring inside walls. 
+OmniControl is a smart home automation system based on wireless communication, removing the need for new wiring inside walls. The PDF documentation was created with the standardized HTBLuVA frame. All field names stayed the same. The information within them was translated to English.
 
 ## Structure
 
