@@ -1,2 +1,5 @@
 Hardware/**/**/**/*.zip
 .pcb-forge
+
+**/**/.DS_Store
+.DS_Store
