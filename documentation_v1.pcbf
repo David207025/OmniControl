@@ -146,7 +146,8 @@
         "size": "a4"
       },
       "extra_args": [
-        "--black-and-white"
+        "--black-and-white",
+        "--mirror"
       ],
       "local_fields": {
         "document_title": "Page 8",

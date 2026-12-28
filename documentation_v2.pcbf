@@ -19,7 +19,7 @@
     "version": "2.0"
   },
   "pages": [
-        {
+    {
       "content": "md",
       "layout": {
         "orientation": false,
@@ -131,7 +131,8 @@
         "size": "a4"
       },
       "extra_args": [
-        "--black-and-white"
+        "--black-and-white",
+        "--mirror"
       ],
       "local_fields": {
         "document_title": "Page 7",
@@ -241,7 +242,8 @@
         "size": "a4"
       },
       "extra_args": [
-        "--black-and-white"
+        "--black-and-white",
+        "--mirror"
       ],
       "local_fields": {
         "document_title": "Page 13",
